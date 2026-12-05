@@ -53,12 +53,15 @@ defaultContentLanguageInSubdir = false
   
 # Palettrollene er målt i nettleser på dagens rendering, ikke valgt på nytt:
 #   dominant  = dagens --color-dominant og headerflate (bg-dominant) = #ffffff
-#   secondary = dagens footerflate = #1d3640
+#   secondary = nettstedets egen primærfarge. Bevisst valgt i stedet for temastandarden
+#               #1d3640, slik at footerflaten bruker nettstedets egen tone.
 #   accent    = nettstedets primærfarge; oklch(35% 0.08 212) rendres som #004553
+# Merk: secondary og accent har nå samme verdi, så 30 %- og 10 %-rollen faller sammen
+# til én farge. Footeren får hvit tekst (on-secondary), målt til 10,63:1.
 # Fontene settes ikke her: temaet godtar bare sans/serif, og Inter ligger i assets/css/custom.css.
 [Params.design]
   dominant = '#ffffff'
-  secondary = '#1d3640'
+  secondary = '#004553'
   accent = '#004553'
 
 canonifyURLs = true
