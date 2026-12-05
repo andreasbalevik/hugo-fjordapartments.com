@@ -1,0 +1,6 @@
+# Hugo pinnes til 0.160.1. Temaet krever minst 0.160.1 (se [module.hugoVersion] i config.toml),
+# og Netlify installerer hugo_extended_<versjon>_Linux-64bit når HUGO_VERSION er satt.
+# Netlify-dokumentasjonen slår fast at verdier i netlify.toml overstyrer samme nøkkel i UI/CLI/API,
+# så denne verdien gjelder også hvis HUGO_VERSION skulle være satt i Netlify-grensesnittet.
+[build.environment]
+  HUGO_VERSION = "0.160.1"

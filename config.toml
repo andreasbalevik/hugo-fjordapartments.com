@@ -68,11 +68,13 @@ enableRobotsTXT = true
   quality = 90
   resampleFilter = 'MitchellNetravali'
 
+# Tailwind/Hugo-pipelinen krever buildStats, stats-mountet og cachebusteren under.
+# Kjør Hugo fra prosjektroten slik at klassene faktisk skannes.
 [build]
   [build.buildStats]
     enable = true
   [[build.cachebusters]]
-    source = 'hugo_stats\.json'
+    source = 'assets/notwatching/hugo_stats\.json'
     target = 'css'
   [[build.cachebusters]]
     source = '(postcss|tailwind)\.config\.js'
@@ -80,3 +82,15 @@ enableRobotsTXT = true
   [[build.cachebusters]]
     source = 'layouts/.*'
     target = 'css'
+
+[module]
+  [module.hugoVersion]
+    min = '0.160.1'
+    extended = true
+  [[module.mounts]]
+    source = 'assets'
+    target = 'assets'
+  [[module.mounts]]
+    source = 'hugo_stats.json'
+    target = 'assets/notwatching/hugo_stats.json'
+    disableWatch = true

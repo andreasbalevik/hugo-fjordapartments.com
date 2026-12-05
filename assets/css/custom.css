@@ -5,4 +5,9 @@
      Kontrast mot hvit: ≥7:1 ✓
   ───────────────────────────────────────────────────────────── */
   --color-primary: oklch(35% 0.08 212);
+
+  /* Inter lastes fra Altinns CDN i partials/custom-script-head.html.
+     Temaet har systemfont som standard, så nettsidens font må settes tilbake her. */
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-heading: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
