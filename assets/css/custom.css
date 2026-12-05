@@ -11,3 +11,9 @@
   --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-heading: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
+
+/* secondary og accent er samme farge (#004553), så «Til toppen»-knappen forsvinner
+   mot footeren. Kant i footerens tekstfarge gir 10,6:1 mot footerflaten. */
+#scroll-to-top {
+  border: 2px solid var(--color-on-secondary, #fff);
+}
