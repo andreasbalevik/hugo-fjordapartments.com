@@ -51,6 +51,16 @@ defaultContentLanguageInSubdir = false
   numberOfRooms = 3
   priceRange = "NOK"
   
+# Palettrollene er målt i nettleser på dagens rendering, ikke valgt på nytt:
+#   dominant  = dagens --color-dominant og headerflate (bg-dominant) = #ffffff
+#   secondary = dagens footerflate = #1d3640
+#   accent    = nettstedets primærfarge; oklch(35% 0.08 212) rendres som #004553
+# Fontene settes ikke her: temaet godtar bare sans/serif, og Inter ligger i assets/css/custom.css.
+[Params.design]
+  dominant = '#ffffff'
+  secondary = '#1d3640'
+  accent = '#004553'
+
 canonifyURLs = true
 enableRobotsTXT = true
 
