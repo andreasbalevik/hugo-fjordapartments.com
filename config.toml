@@ -51,17 +51,16 @@ defaultContentLanguageInSubdir = false
   numberOfRooms = 3
   priceRange = "NOK"
   
-# Palettrollene er målt i nettleser på dagens rendering, ikke valgt på nytt:
-#   dominant  = dagens --color-dominant og headerflate (bg-dominant) = #ffffff
-#   secondary = nettstedets egen primærfarge. Bevisst valgt i stedet for temastandarden
-#               #1d3640, slik at footerflaten bruker nettstedets egen tone.
-#   accent    = nettstedets primærfarge; oklch(35% 0.08 212) rendres som #004553
-# Merk: secondary og accent har nå samme verdi, så 30 %- og 10 %-rollen faller sammen
-# til én farge. Footeren får hvit tekst (on-secondary), målt til 10,63:1.
-# Fontene settes ikke her: temaet godtar bare sans/serif, og Inter ligger i assets/css/custom.css.
+# Palett avledet fra nettstedets primærfarge #004553 (fjordpetrol):
+#   dominant  = #ffffff  side og header (lag 1)
+#   surface   = #edf4f5  rolig petrolhvit for vekslende seksjoner og innholdsbokser (lag 2), svart tekst 18,9:1
+#   secondary = #0f2a33  dyp fjordpetrol for footeren (lag 3), hvit tekst 15,0:1
+#   accent    = #004553  knapper og lenker (lag 4), 10,6:1 mot hvit og 9,5:1 mot surface
+# Fontene settes ikke her: Inter lastes i custom-script-head.html og settes i assets/css/custom.css.
 [Params.design]
   dominant = '#ffffff'
-  secondary = '#004553'
+  surface = '#edf4f5'
+  secondary = '#0f2a33'
   accent = '#004553'
 
 canonifyURLs = true

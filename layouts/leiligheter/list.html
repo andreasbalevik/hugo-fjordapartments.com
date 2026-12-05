@@ -7,7 +7,7 @@
 
         {{ with .Page.Params.intro }}
         <div class="flex flex-col sm:flex-row sm:items-center gap-3 justify-between
-                    bg-primary/5 border border-primary/15 rounded-lg px-6 py-4">
+                    bg-surface text-on-surface border border-primary/15 rounded-lg px-6 py-4">
             <p class="text-base text-gray-700 leading-normal m-0">{{ . }}</p>
             {{ $btnText := index $.Page.Params "intro-button-text" }}
             {{ $infoPage := $.Site.GetPage "info" }}
