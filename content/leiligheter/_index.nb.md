@@ -15,7 +15,7 @@ images:
 
 # CONTENT
 title: Leiligheter i Balestrand
-description: Tre leiligheter på Holmen 19, alle med balkong, fjordutsikt og korte avstander til sentrum og fjordens aktiviteter.
+description: Tre leiligheter med balkong på Holmen 19, med kort vei til sentrum og aktiviteter ved fjorden. Holmen 19A og 19B har fjordutsikt.
 keywords:
   - leiligheter i Balestrand
   - Balestrand overnatting
@@ -24,7 +24,7 @@ keywords:
   - fjordutsikt
 intro-button: Vis alle leiligheter
 
-intro: Vi har tre leiligheter tilgjengelig — Holmen 19A, 19B og 19C. Vi bruker Airbnb for booking. Under finner du alle leilighetene med bilder, fasiliteter og direktelenke til bestilling.
+intro: Holmen 19A, 19B og 19C kan bestilles via Airbnb. Her finner du bilder, fasiliteter og bestillingslenke for hver leilighet.
 intro-button-text: Praktisk informasjon
 
 basic_apartments: Generell informasjon

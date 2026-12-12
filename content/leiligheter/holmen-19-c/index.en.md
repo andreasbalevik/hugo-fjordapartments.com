@@ -1,6 +1,6 @@
 ---
 title: Holmen 19C
-description: "Apartment for 4 guests with 2 bedrooms, an evening sun balcony and flexible bed layout. Ideal for couples or small families."
+description: "Apartment for 4 guests with 2 bedrooms, a balcony with evening sun and flexible bed layout, but no fjord view. Ideal for couples or small families."
 desc: "Apartment for 4 guests with 2 bedrooms and a balcony with evening sun. One bedroom can be split into two singles. No fjord view."
 keywords:
   - Holmen 19C
@@ -13,8 +13,8 @@ details:
 - "134 sq.m"
 
 images:
-- src: /images/apartments/19c/3.JPG
-  alt: Living room in Holmen 19C with fjord light and seating
+- src: /images/apartments/19c/3.jpg
+  alt: Living room in Holmen 19C with seating
 - src: /images/apartments/19c/7.JPG
   alt: Dining table and kitchen area
 - src: /images/apartments/19c/1.JPG

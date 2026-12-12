@@ -6,7 +6,7 @@
 # CONTENT
 
 title: Wohnungen in Balestrand
-description: Drei Apartments auf Holmen 19 mitten in Balestrand, alle mit Balkon, Fjordblick und einfacher Airbnb-Buchung.
+description: Drei Apartments mit Balkon auf Holmen 19 mitten in Balestrand. Holmen 19A und 19B bieten Fjordblick. Buchen Sie über Airbnb.
 keywords:
   - Wohnungen in Balestrand
   - Fjordblick Apartment
@@ -25,8 +25,8 @@ images:
     alt: Zentrum von Balestrand mit Bergen und Fjord
 
 jumbotrone:
-  title: Balestrand Fjord Apartments
-  description: Drei moderne Apartments auf Holmen 19. Balkon, Fjordblick und voll möbliert — buchen Sie über Airbnb.
+  title: "Bale\u00ADstrand Fjord Apart\u00ADments" # Soft hyphens for narrow screens.
+  description: Drei moderne, voll möblierte Apartments mit Balkon auf Holmen 19, mit Fjordblick von 19A und 19B. Buchen Sie über Airbnb.
   button:
     text: Wohnungen anzeigen
     href: /leiligheter

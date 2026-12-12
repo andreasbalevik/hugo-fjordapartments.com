@@ -31,6 +31,7 @@ activeties:
   desc: Guided kayak tours and rentals on the Sognefjord — experience the fjord from the water.
   images:
     - src: /images/balestrandkayak.png
+  button: Visit website
   homepage: https://kayak-balestrand.no/
 - title: Balestrand Adventure
   desc: Authentic, nature-based experiences in the heart of the Sognefjord region.
@@ -73,7 +74,7 @@ activeties:
   source: ciderhuset.no
 - title: Hiking
   desc: Trails for all levels — from short viewpoint walks to challenging mountain summits. Map available below.
-  homepage: static/balestrand_hiking_map.pdf
+  homepage: /images/balestrand_hiking_map.pdf
   images:
       - src: /images/balestrand_hiking.jpg
         alt: balestrand hiking mountains trails view amazing fjord

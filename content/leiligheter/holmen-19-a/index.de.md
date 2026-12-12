@@ -9,8 +9,8 @@ keywords:
   - familienfreundliche Unterkunft
   - Airbnb Balestrand
 details:
-- "4 personen"
-- "2 schlafzimmer"
+- "4 Personen"
+- "2 Schlafzimmer"
 - "134 qm"
 
 images:

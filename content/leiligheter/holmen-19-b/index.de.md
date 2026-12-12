@@ -9,8 +9,8 @@ keywords:
   - zwei Balkone
   - Balestrand Zentrum
 details:
-- "8 personen"
-- "4 schlafzimmer"
+- "8 Personen"
+- "4 Schlafzimmer"
 - "193 qm"
 
 images:

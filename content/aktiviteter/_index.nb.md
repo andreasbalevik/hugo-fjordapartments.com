@@ -27,7 +27,7 @@ activeties:
   homepage: https://www.heitbalestrand.com/
   source: heitbalestrand.com/
 - title: Kayak Balestrand
-  desc: Guidede kajakkurer og utleie i fjordlandskapet. Sognefjorden sett fra vannet.
+  desc: Guidede kajakkturer og utleie i fjordlandskapet. Sognefjorden sett fra vannet.
   images:
     - src: /images/balestrandkayak.png
   homepage: https://kayak-balestrand.no/

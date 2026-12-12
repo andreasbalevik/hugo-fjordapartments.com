@@ -13,11 +13,11 @@
     <div class="p-6 md:p-8 flex flex-col gap-4 flex-1 rounded-b-lg">
 
         <h2 itemprop="name"
-            class="text-xl md:text-2xl font-medium leading-[1.2] tracking-[-0.015em] text-balance mt-0 mb-0 text-gray-900">
+            class="text-xl mt-0 mb-0 text-gray-900">
             {{.Page.Title}}
         </h2>
 
-        <p class="text-base leading-normal text-gray-700 flex-1">
+        <p class="text-base text-gray-700 flex-1">
             {{.Page.Params.desc}}
         </p>
 
@@ -33,7 +33,7 @@
         {{ end }}
 
         {{ with .Page.Params.homepage }}
-            <a class="inline-flex items-center gap-2 text-base font-semibold
+            <a class="inline-flex items-center gap-2 text-sm font-semibold
                       bg-primary hover:bg-primary/90 active:bg-primary/80
                       text-white px-6 py-3 rounded-lg shadow-sm
                       hover:shadow transition-all duration-300 w-fit

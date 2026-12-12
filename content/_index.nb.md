@@ -6,7 +6,7 @@
 # CONTENT
 
 title: Leiligheter i Balestrand
-description: Tre leiligheter i sentrum av Balestrand med balkong, fjordutsikt og enkel booking via Airbnb.
+description: Tre leiligheter med balkong i sentrum av Balestrand. Holmen 19A og 19B har fjordutsikt. Bestill via Airbnb.
 keywords:
   - leiligheter i Balestrand
   - fjordutsikt
@@ -25,8 +25,8 @@ images:
     alt: Balestrand sentrum med fjell og fjord i bakgrunnen
 
 jumbotrone:
-  title: Leiligheter i Balestrand — Balestrand Fjord Apartments
-  description: Tre moderne leiligheter på Holmen 19. Balkong, fjordutsikt og fullt møblert — book via Airbnb.
+  title: "Leilig\u00ADheter i Bale\u00ADstrand" # Myke bindestreker på smale skjermer.
+  description: Tre moderne, fullt møblerte leiligheter med balkong på Holmen 19, med fjordutsikt fra 19A og 19B. Bestill via Airbnb.
   button:
     text: Se leilighetene
     href: /nb/leiligheter

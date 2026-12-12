@@ -1,5 +1,6 @@
 ---
 title: Holmen 19C
+description: "Wohnung für 4 Gäste mit 2 Schlafzimmern und Balkon mit Abendsonne, ohne Fjordblick. Ein Schlafzimmer kann mit zwei Einzelbetten eingerichtet werden."
 desc: "Wohnung für 4 Gäste mit 2 Schlafzimmern und Balkon mit Abendsonne. Ein Zimmer kann in zwei Einzelbetten umgewandelt werden. Keine Fjordaussicht."
 
 details:
@@ -8,7 +9,7 @@ details:
 - "134 qm"
 
 images: 
-- src: /images/apartments/19c/3.JPG
+- src: /images/apartments/19c/3.jpg
 - src: /images/apartments/19c/7.JPG
 - src: /images/apartments/19c/1.JPG
 - src: /images/apartments/19c/2.JPG

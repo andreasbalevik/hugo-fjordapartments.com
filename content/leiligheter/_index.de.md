@@ -16,14 +16,14 @@ images:
 
 # CONTENT
 title: Wohnungen in Balestrand
-description: Drei Wohnungen auf Holmen 19, jeweils mit Balkon, Fjordblick und kurzer Distanz zum Zentrum und zu Fjorderlebnissen.
+description: Drei Wohnungen mit Balkon auf Holmen 19, nahe dem Zentrum und den Aktivitäten am Fjord. Holmen 19A und 19B bieten Fjordblick.
 keywords:
   - Wohnungen in Balestrand
   - Fjordblick Apartment
   - Airbnb Balestrand
   - Holmen 19 Unterkunft
   - Sognefjord Übernachtung
-intro: Wir haben drei Apartments verfügbar — Holmen 19A, 19B und 19C. Alle sind über Airbnb buchbar. Weiter unten finden Sie jedes Apartment mit Fotos, Ausstattung und Buchungslink.
+intro: Holmen 19A, 19B und 19C sind über Airbnb buchbar. Hier finden Sie Fotos, Ausstattung und einen Buchungslink für jedes Apartment.
 intro-button-text: Praktische Informationen
 
 ---

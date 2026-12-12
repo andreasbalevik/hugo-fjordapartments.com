@@ -3,24 +3,24 @@
 <section class="bg-surface text-on-surface">
     <div class="container">
 
-        <div class="bg-white border border-primary/15 rounded-lg shadow-sm overflow-hidden">
+        <div class="grid items-center overflow-hidden rounded-lg border border-primary/15 bg-white shadow-sm md:grid-cols-2">
 
-            <div class="overflow-hidden rounded-t-lg">
+            <div class="overflow-hidden">
                 {{ partial "components/images/carousel" (dict "images" .Params.images "preset" "hero") }}
             </div>
 
-            <div class="py-12 px-6 md:px-12 text-center">
-                <h1 class="text-3xl md:text-4xl lg:text-5xl font-medium leading-[1.2] tracking-[-0.015em] text-balance mt-0 mb-6 text-gray-900">
+            <div class="py-12 px-4 sm:px-6 lg:px-12 text-center">
+                <h1 class="text-balance break-words mt-0 mb-6 text-gray-900">
                     {{.Page.Params.jumbotrone.title}}
                 </h1>
-                <p class="text-lg leading-normal text-gray-700 mb-6 max-w-2xl mx-auto">
+                <p class="text-lg text-gray-700 mb-6 max-w-2xl mx-auto">
                     {{.Page.Params.jumbotrone.description}}
                 </p>
 
                 {{ $text := .Page.Params.jumbotrone.button.text }}
                 {{ with .Site.GetPage "leiligheter" }}
                 <a href="{{.RelPermalink}}"
-                    class="inline-flex items-center gap-2 text-base font-semibold
+                    class="inline-flex items-center gap-2 text-sm font-semibold
                            bg-primary hover:bg-primary/90 active:bg-primary/80
                            text-white px-6 py-3 rounded-lg shadow-sm
                            hover:shadow transition-all duration-300

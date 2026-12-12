@@ -1,6 +1,6 @@
 ---
 title: Holmen 19C
-description: "Leilighet for 4 personer med 2 soverom, balkong med kveldssol og fleksibel inndeling av sengene. Perfekt for par eller små familier."
+description: "Leilighet for 4 personer med 2 soverom, balkong med kveldssol og fleksibel inndeling av sengene, men uten fjordutsikt. Perfekt for par eller små familier."
 desc: "Leilighet for 4 personer med 2 soverom og balkong med kveldssol. Fleksibelt soveroppsett — ett rom kan deles til to enkeltsenger. Ingen fjordutsikt."
 keywords:
   - Holmen 19C
@@ -13,8 +13,8 @@ details:
   - "134 kvm"
 
 images:
-  - src: /images/apartments/19c/3.JPG
-    alt: Stue i Holmen 19C med fjordlys og sitteplasser
+  - src: /images/apartments/19c/3.jpg
+    alt: Stue i Holmen 19C med sitteplasser
   - src: /images/apartments/19c/7.JPG
     alt: Spisebord og kjøkkenområde
   - src: /images/apartments/19c/1.JPG

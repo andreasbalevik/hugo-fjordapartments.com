@@ -17,14 +17,14 @@ images:
 
 # CONTENT
 title: Apartments in Balestrand
-description: Three apartments on Holmen 19, each with a balcony, fjord view and quick access to town and fjord activities.
+description: Three apartments with balconies on Holmen 19, close to town and fjord activities. Holmen 19A and 19B have fjord views.
 keywords:
   - apartments in Balestrand
   - fjord view apartments
   - Airbnb Balestrand
   - Holmen 19 stay
   - Sognefjord accommodation
-intro: We have three apartments available — Holmen 19A, 19B and 19C — all bookable via Airbnb. Below you will find each unit with photos, amenities and a direct booking link.
+intro: Holmen 19A, 19B and 19C can be booked via Airbnb. Here you will find photos, amenities and a booking link for each apartment.
 intro-button-text: Practical information
 
 ---

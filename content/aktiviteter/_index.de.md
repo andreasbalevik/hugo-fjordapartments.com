@@ -32,6 +32,7 @@ activeties:
   desc: Geführte Kajak-Touren und Verleih auf dem Sognefjord — den Fjord vom Wasser aus erleben.
   images:
     - src: /images/balestrandkayak.png
+  button: Zur Website
   homepage: https://kayak-balestrand.no/
 - title: Balestrand Adventure
   desc: Authentische Naturerlebnisse im Herzen der Sognefjord-Region.
@@ -79,7 +80,7 @@ activeties:
 
 - title: Wandern
   desc: Wanderwege für alle Niveaus — von kurzen Aussichtstouren bis zu anspruchsvollen Gipfeln. Karte verfügbar.
-  homepage: static/balestrand_hiking_map.pdf
+  homepage: /images/balestrand_hiking_map.pdf
   images:
       - src: /images/balestrand_hiking.jpg
         alt: balestrand hiking mountains trails view amazing fjord

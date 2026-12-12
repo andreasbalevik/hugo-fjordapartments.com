@@ -6,7 +6,7 @@
 # CONTENT
 
 title: Apartments in Balestrand
-description: Three centrally located apartments on Holmen 19 with balconies, fjord views and easy Airbnb booking.
+description: Three centrally located apartments with balconies on Holmen 19. Holmen 19A and 19B have fjord views. Book via Airbnb.
 keywords:
   - apartments in Balestrand
   - fjord view apartment
@@ -25,8 +25,8 @@ images:
     alt: Balestrand town with mountains and fjord in the distance
 
 jumbotrone:
-  title: Balestrand Fjord Apartments
-  description: Three modern apartments on Holmen 19. Balcony, fjord view and fully furnished — book via Airbnb.
+  title: "Bale\u00ADstrand Fjord Apart\u00ADments" # Soft hyphens for narrow screens.
+  description: Three modern, fully furnished apartments with balconies on Holmen 19, with fjord views from 19A and 19B. Book via Airbnb.
   button:
     text: View apartments
     href: /leiligheter

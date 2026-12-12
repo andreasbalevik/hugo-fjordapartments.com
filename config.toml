@@ -31,7 +31,7 @@ defaultContentLanguageInSubdir = false
   brand_image = "https://fjordapartments.no/images/holmen_hu5c462718f5c094e8219d8230346b031d_520206_400x275_fill_q100_mitchellnetravali_smart1.jpg"
   keywords = ['Fjordapartments', 'Balestrand', 'Vestland', 'overnatting', 'leilighet', 'fjord', 'Norge']
   email = "lidalsiv@gmail.com"
-  description = "Tre leiligheter i hjertet av Balestrand — med balkong og fjordutsikt. Fullt møblert og klar for opphold."
+  description = "Tre fullt møblerte leiligheter med balkong i hjertet av Balestrand. Holmen 19A og 19B har fjordutsikt."
 
   # Lokasjon
   address = "Holmen 19"
@@ -56,7 +56,7 @@ defaultContentLanguageInSubdir = false
 #   surface   = #edf4f5  rolig petrolhvit for vekslende seksjoner og innholdsbokser (lag 2), svart tekst 18,9:1
 #   secondary = #0f2a33  dyp fjordpetrol for footeren (lag 3), hvit tekst 15,0:1
 #   accent    = #004553  knapper og lenker (lag 4), 10,6:1 mot hvit og 9,5:1 mot surface
-# Fontene settes ikke her: Inter lastes i custom-script-head.html og settes i assets/css/custom.css.
+# Typografien arves fra temaets selvhostede Inter og felles skala.
 [Params.design]
   dominant = '#ffffff'
   surface = '#edf4f5'
