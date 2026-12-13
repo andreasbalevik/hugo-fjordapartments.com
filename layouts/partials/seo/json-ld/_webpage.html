@@ -9,10 +9,8 @@
   "@id": "{{ .Permalink }}#apartment",
   "name": "{{ .Title }}",
   "description": "{{ .Page.Params.description | default .Page.Params.desc }}"
-  {{ with .Page.Params.images }}
-  ,"image": [
-    {{ range $i, $img := . }}{{ if $i }},{{ end }}"{{ $img.src | absURL }}"{{ end }}
-  ]
+  {{ range first 1 .Page.Params.images }}
+    {{ with resources.Get .src }},"image": "{{ (.Fit "1200x1200 webp").Permalink }}"{{ end }}
   {{ end }}
   ,"containedInPlace": {
     "@type": "LodgingBusiness",
@@ -88,22 +86,9 @@
   "@type": "WebPage",
   "name": "{{ .Title }}",
   "url": "{{ .Permalink }}",
-  "mainEntity": {
-    "@type": "Article",
-    "headline": "{{ .Title }}",
-    "description": "{{ .Page.Params.description }}",
-    "image": "{{ with .Page.Params.image }}{{ . | absURL }}{{ else }}{{ .Site.Params.brand_image | absURL }}{{ end }}",
-    "publisher": {
-      "@type": "Organization",
-      "name": "{{ .Site.Title }}",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "{{ .Site.Params.brand_image | absURL }}"
-      }
-    }
-  }
+  "isPartOf": { "@id": "{{ site.Home.Permalink }}#website" },
+  "description": "{{ .Description | default (.Summary | plainify) }}"
 }
 </script>
-
 {{ end }}
 {{ end }}

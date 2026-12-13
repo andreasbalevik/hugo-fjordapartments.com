@@ -3,7 +3,7 @@
 <section class="bg-surface text-on-surface">
     <div class="container">
 
-        <div class="grid items-center overflow-hidden rounded-lg border border-primary/15 bg-white shadow-sm md:grid-cols-2">
+        <div class="mx-auto grid max-w-3xl items-center overflow-hidden rounded-lg border border-primary/15 bg-white shadow-sm 2xl:max-w-none 2xl:grid-cols-2">
 
             <div class="overflow-hidden">
                 {{ partial "components/images/carousel" (dict "images" .Params.images "preset" "hero") }}
@@ -26,7 +26,7 @@
                            hover:shadow transition-all duration-300
                            focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                     {{ $text }}
-                    <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                    {{ partial "components/icon.html" (dict "name" "arrow-right" "class" "w-4 h-4") }}
                 </a>
                 {{ end }}
             </div>

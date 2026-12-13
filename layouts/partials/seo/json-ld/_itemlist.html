@@ -20,13 +20,14 @@
       {{ if eq $.Section "leiligheter" }}
       "item": {
         "@type": "Apartment",
+        "@id": "{{ $page.Permalink }}#apartment",
         "name": "{{ $page.Title }}",
         "url": "{{ $page.Permalink }}"
         {{ $desc := $page.Params.description | default $page.Params.desc }}
         {{ with $desc }},"description": "{{ . }}"{{ end }}
         {{ with $page.Params.images }}
           {{ range first 1 . }}
-        ,"image": "{{ .src | absURL }}"
+        {{ with resources.Get .src }},"image": "{{ (.Fit "1200x1200 webp").Permalink }}"{{ end }}
           {{ end }}
         {{ end }}
         {{ with $page.Params.link }}

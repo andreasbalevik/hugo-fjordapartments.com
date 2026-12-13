@@ -36,7 +36,7 @@
                                hover:shadow transition-all duration-300 w-fit
                                focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                         {{ $btnText }}
-                        <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                        {{ partial "components/icon.html" (dict "name" "arrow-right" "class" "w-4 h-4") }}
                     </a>
                     {{ end }}
                 </div>

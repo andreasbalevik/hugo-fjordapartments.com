@@ -3,13 +3,13 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["LodgingBusiness", "VacationRental"],
+  "@type": "LodgingBusiness",
   "@id": "{{ .Site.BaseURL }}#localbusiness",
   "name": "{{ .Site.Title }}",
   "description": "{{ .Page.Params.description | default .Site.Params.description }}"
   {{ with .Page.Params.images }}
     {{ range first 1 . }}
-  ,"image": "{{ .src | absURL }}"
+  {{ with resources.Get .src }},"image": "{{ (.Fit "1200x1200 webp").Permalink }}"{{ end }}
     {{ end }}
   {{ end }}
   ,"url": "{{ .Site.BaseURL }}"
@@ -32,18 +32,6 @@
   {{ end }}
   {{ with .Site.Params.checkInTime }},"checkinTime": "{{ . }}"{{ end }}
   {{ with .Site.Params.checkOutTime }},"checkoutTime": "{{ . }}"{{ end }}
-  {{ with .Site.Params.priceRange }},"priceRange": "{{ . }}"{{ end }}
-  ,"numberOfRooms": {{ .Site.Params.numberOfRooms | default 3 }}
-  ,"amenityFeature": [
-    { "@type": "LocationFeatureSpecification", "name": "Balkong", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Fullt utstyrt kjøkken", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Internett / WiFi", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Parkering", "value": true }
-  ]
-  ,"audience": {
-    "@type": "TouristAudience",
-    "audienceType": "Reisende til Balestrand"
-  }
   {{ with .Site.Params.hasMap }},"hasMap": "{{ . }}"{{ end }}
   {{ with .Site.Params.social }}
   ,"sameAs": [{{ range $i, $url := . }}{{ if $i }},{{ end }}"{{ $url }}"{{ end }}]
@@ -54,13 +42,14 @@
     {{ if $i }},{{ end }}
     {
       "@type": "Apartment",
+      "@id": "{{ $apt.Permalink }}#apartment",
       "name": "{{ $apt.Title }}",
       "url": "{{ $apt.Permalink }}"
       {{ $desc := $apt.Params.description | default $apt.Params.desc }}
       {{ with $desc }},"description": "{{ . }}"{{ end }}
       {{ with $apt.Params.images }}
         {{ range first 1 . }}
-      ,"image": "{{ .src | absURL }}"
+      {{ with resources.Get .src }},"image": "{{ (.Fit "1200x1200 webp").Permalink }}"{{ end }}
         {{ end }}
       {{ end }}
       {{ with $apt.Params.link }}
