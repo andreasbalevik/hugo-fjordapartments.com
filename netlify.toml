@@ -2,5 +2,14 @@
 # og Netlify installerer hugo_extended_<versjon>_Linux-64bit når HUGO_VERSION er satt.
 # Netlify-dokumentasjonen slår fast at verdier i netlify.toml overstyrer samme nøkkel i UI/CLI/API,
 # så denne verdien gjelder også hvis HUGO_VERSION skulle være satt i Netlify-grensesnittet.
+[build]
+  command = "hugo build --gc --minify"
+  publish = "public"
+
 [build.environment]
   HUGO_VERSION = "0.160.1"
+  # Tailwind kompileres av temaet gjennom css.TailwindCSS, som starter
+  # node (@tailwindcss/cli). Uten Node feiler bygget med
+  # "TAILWINDCSS: failed to transform ... env: node: No such file or directory".
+  # Netlifys standard-LTS (22) dekker kravet fra @tailwindcss/oxide (node >= 20).
+  NODE_VERSION = "22"
