@@ -11,7 +11,7 @@ sitemap:
 
 # CONTENT
 title: Praktische Information
-description: Alles Wichtige zu Buchung, Check-in, Ausstattung und Kontakt.
+description: Planen Sie Ihren Aufenthalt in Balestrand mit Informationen zu Lage, Buchung und Ausstattung der Apartments. Hier finden Sie auch die Check-in- und Checkout-Zeiten sowie Kontaktdaten, falls Sie Hilfe benötigen.
 faq:
 - title: Lage
   content: Unsere Apartments befinden sich im Herzen von Balestrand. Kurze Wege zu allem, was Sie brauchen — Lebensmittelgeschäfte, Restaurants, Touristeninformation und Fußweg zum Boot (Bergen, Flåm), Bus und Parkplatz.

@@ -25,8 +25,8 @@ images:
     alt: Balestrand town with mountains and fjord in the distance
 
 jumbotrone:
-  title: "Bale\u00ADstrand Fjord Apart\u00ADments" # Soft hyphens for narrow screens.
-  description: Three modern, fully furnished apartments with balconies on Holmen 19, with fjord views from 19A and 19B. Book via Airbnb.
+  title: Apartments in central Balestrand
+  description: Welcome to Holmen 19 – we have three fully furnished apartments, each with a private balcony, in the heart of Balestrand. Easy booking through Airbnb.
   button:
     text: View apartments
     href: /leiligheter

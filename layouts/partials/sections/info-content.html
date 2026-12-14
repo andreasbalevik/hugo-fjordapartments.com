@@ -1,0 +1,18 @@
+        <div class="w-full md:max-w-[768px] flex flex-col gap-4 md:gap-6 text-left">
+            {{ range .Page.Params.faq }}
+            <article class="bg-surface text-on-surface border border-primary/15 rounded-lg shadow-sm p-6 md:p-8">
+                <h2 class="flex items-center gap-4 text-3xl font-semibold mt-0 mb-4 text-gray-900">
+                    <span class="flex items-center justify-center w-9 h-9 rounded-md bg-primary/8 text-primary shrink-0">
+                        {{ partial "components/icon.html" (dict "name" "question-mark-circle" "class" "w-5 h-5") }}
+                    </span>
+                    <span class="min-w-0 wrap-anywhere">{{.title}}</span>
+                </h2>
+                <div class="text-base text-gray-700
+                            [&_li]:list-disc [&_li]:ml-6 [&_li]:mt-1
+                            [&_b]:font-medium [&_b]:text-gray-900
+                            [&_a]:text-primary [&_a]:underline [&_a]:underline-offset-2">
+                    {{.content | safeHTML}}
+                </div>
+            </article>
+            {{ end }}
+        </div>

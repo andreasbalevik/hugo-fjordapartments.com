@@ -1,0 +1,8 @@
+        <h1 class="text-4xl font-semibold text-balance mt-0 mb-6 text-white">
+            {{.Page.Title}}
+        </h1>
+        {{ with .Page.Params.description }}
+            <p class="text-lg font-normal text-white/80 max-w-[672px]">
+                {{.}}
+            </p>
+        {{ end }}

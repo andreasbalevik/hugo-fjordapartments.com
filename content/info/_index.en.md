@@ -11,7 +11,7 @@ sitemap:
 
 # CONTENT
 title: Practical information
-description: Booking, check-in, facilities and contact.
+description: Plan your stay in Balestrand with information about the location, booking and what the apartments offer. You'll also find check-in and checkout times and contact details if you need help.
 faq:
 - title: Location
   content: Our apartments are located in the heart of Balestrand. Short distances to everything you need — grocery stores, restaurants, tourist information, and walking distance to the boat (Bergen, Flåm), bus and parking.

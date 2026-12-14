@@ -10,7 +10,7 @@ sitemap:
 
 # CONTENT
 title: Praktisk informasjon
-description: Booking, innsjekk, fasiliteter og kontakt.
+description: Planlegg oppholdet i Balestrand med informasjon om beliggenhet, bestilling og hva leilighetene tilbyr. Her finner du også tider for inn- og utsjekk og kontaktinformasjon hvis du trenger hjelp.
 faq:
 - title: Lokasjon
   content: Våre leiligheter ligger midt i Balestrand sentrum. Kort avstand til det du trenger — matbutikker, restauranter, turistinformasjon og gode aktivitetsmuligheter. Gangavstand til båt (Bergen, Flåm), buss og parkering.

@@ -1,51 +1,5 @@
 {{ define "main" }}
-
 {{ partial "components/heading.html" . }}
-
-<section class="bg-surface text-on-surface">
-    <div class="container">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-            {{ range .Page.Params.activeties }}
-
-            {{ $btnText := or .button "Besøk nettsted" }}
-
-            <article class="bg-white border border-primary/15 rounded-lg shadow-sm
-                            hover:shadow transition-all duration-300 overflow-hidden flex flex-col">
-
-                <div class="overflow-hidden rounded-t-lg">
-                    {{ partial "components/images/image.html" (dict
-                        "src" (index .images 0).src
-                        "alt" (or (index .images 0).alt .title)
-                        "preset" "card"
-                    ) }}
-                </div>
-
-                <div class="p-6 flex flex-col gap-3 flex-1 rounded-b-lg">
-                    <h2 class="text-xl mt-0 mb-2 text-gray-900">
-                        {{.title}}
-                    </h2>
-                    <p class="text-base text-gray-700 flex-1 mb-4">
-                        {{.desc}}
-                    </p>
-                    {{ with .homepage }}
-                    <a href="{{ . }}"
-                        target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center gap-2 text-sm font-semibold
-                               bg-primary hover:bg-primary/90 active:bg-primary/80
-                               text-white px-6 py-3 rounded-lg shadow-sm
-                               hover:shadow transition-all duration-300 w-fit
-                               focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-                        {{ $btnText }}
-                        {{ partial "components/icon.html" (dict "name" "arrow-right" "class" "w-4 h-4") }}
-                    </a>
-                    {{ end }}
-                </div>
-
-            </article>
-
-            {{ end }}
-        </div>
-    </div>
-</section>
-
+{{ $content := partial "sections/activities-content.html" . }}
+{{ partial "components/section.html" (dict "background" "surface" "content" $content) }}
 {{ end }}

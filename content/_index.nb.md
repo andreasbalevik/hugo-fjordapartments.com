@@ -25,8 +25,8 @@ images:
     alt: Balestrand sentrum med fjell og fjord i bakgrunnen
 
 jumbotrone:
-  title: "Leilig\u00ADheter i Bale\u00ADstrand" # Myke bindestreker på smale skjermer.
-  description: Tre moderne, fullt møblerte leiligheter med balkong på Holmen 19, med fjordutsikt fra 19A og 19B. Bestill via Airbnb.
+  title: Leiligheter i Balestrand sentrum
+  description: Velkommen til Holmen 19 – vi har tre fullt møblerte leiligheter med egen balkong, midt i Balestrand. Enkel booking via Airbnb.
   button:
     text: Se leilighetene
     href: /nb/leiligheter
