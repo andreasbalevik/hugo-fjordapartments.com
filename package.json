@@ -8,8 +8,8 @@
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.0.0",
-    "@tailwindcss/typography": "github:tailwindcss/typography",
-    "tailwindcss": "^4.0.0"
+    "@tailwindcss/typography": "^0.5.20",
+    "tailwindcss": "^4.2.2"
   },
   "repository": {
     "type": "git",

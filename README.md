@@ -1,34 +1,21 @@
 # hugo-fjordapartments.com
 
-Website using Hugo
+## Introduction
 
-https://www.fjordapartments.com/
-
+Hugo website for Balestrand Fjord Apartments. It presents the apartments to guests looking for information.
 
 ## Getting started
-```
+
+Requires Hugo 0.160.1 extended and Node.js 22, as pinned in `netlify.toml` and `config.toml`.
+
+```sh
 npm install
-hugo serve
+hugo server
+hugo build --gc --minify
 ```
 
-### Watch theme changes
-```
-npm run watch-tw
-```
+`npm install` also installs the theme dependencies through the `install` script in `package.json`. Open http://localhost:1313/ locally; the build output goes to `public/`.
 
-### Theme
+## Configuration
 
-#### Colors
-Add `partials/utils/colors.css` to overwrite colors in `tailwind.config.js`
-
-### Homepage hero
-
-The homepage uses the theme's shared `components/hero.html` with the first entry in `images` as its photo. Edit the title, description and button label under `jumbotrone` in each `content/_index.*.md` translation. The button links to the apartments page in the current language.
-
-### Typography
-
-The updated shared theme owns the 112.5% root size and standard Tailwind text tokens. Local templates use `text-4xl font-semibold` for H1, `text-3xl font-semibold` for H2 and `text-lg font-normal` for introductions. Info stays left-aligned and fills the container on mobile; its desktop reading column remains capped at 768px. Local introductions retain their existing 672px or 768px reading-width limits when the root size changes.
-
-### Sections
-
-The updated theme's `components/section.html` supplies the section wrapper, container and default `md` vertical spacing. Page-specific content lives in `layouts/partials/sections/`; backgrounds and the apartment list's container layout are passed to the shared partial.
+Site settings, languages, and design colours are in `config.toml`, build settings and versions are in `netlify.toml`, and scripts and dependencies are in `package.json`. Content is in `content/`, layouts in `layouts/`, site CSS in `assets/css/custom.css`, and the theme in `themes/balevikit-tailwindcss-hugo-theme/`.
